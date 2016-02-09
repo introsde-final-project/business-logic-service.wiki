@@ -1,6 +1,6 @@
 # Business Logic Service
 
-Business Logic Service applies business rules to various components of the application.This service is implemented in REST. It obtains data from Storage Service in `JSON` analyzes it, applies logic it and sends the respective output in `JSON` to the User Interface Service.
+Business Logic Service applies business rules to various components of the application.This service is implemented with [RESTful APIs](https://github.com/introsde-final-project/business-logic-service/wiki/Supported-APIs). It obtains data from Storage Service in `JSON` analyzes it, applies logic it and sends the respective output in `JSON` to the User Interface Service.
 
 #### Structure
 
@@ -62,7 +62,7 @@ Contains description of the dependencies of a module, its published artifacts an
 
 #### Program Execution
 
-To Execute Client:
+To Execute Server:
 
 1. Open the terminal.
 
