@@ -1,6 +1,6 @@
 ### Supported API Requests
 
-All the response of these APIs are in `JSON` format.
+All the response of these APIs are in `JSON` format. Since we implement our business logic in the information that we obtain from Storage Service, we use `GET` request in this application.
 
 `Request #1: GET /user`
 
